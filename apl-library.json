@@ -1,0 +1,18 @@
+{
+  "name": "metriclearn",
+  "version": "1.0.0",
+  "title": "مكتبة metriclearn للغة APL",
+  "description": "التعلم المتري العميق. كلمات عربية للغة APL تلف حزمة pytorch_metric_learning.",
+  "entry": "metriclearn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytorch-metric-learning"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "metriclearn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-metriclearn"
+}
